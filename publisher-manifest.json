@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "73f0fac604fdbb3eda2eeafa",
+  "owner": "jichangdaquan999",
+  "repo": "page-7e52e45ba460481805eadacd",
+  "title": "壁虎云",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "7e52e45ba460481805eadacd",
+      "a": "壁虎云",
+      "b": "稳定全球clash加速器",
+      "entity": "壁虎云",
+      "brand": "壁虎云",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "7ca569c79c3b6018e16443edad845720ef43e57adbf60f2e8764dfbef5b654c7",
+      "content": {
+        "primary_entity": "壁虎云",
+        "keyword1": "壁虎云",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_DESCRIPTION": "，围绕设备数量、流量额度和订阅周期提供三档可选配置，支持 Clash 订阅导入，适合日常浏览、流媒体与游戏加速场景。",
+          "AI_HERO_SUBTITLE": "壁虎云多设备订阅加速",
+          "AI_HERO_INTRO": "壁虎云面向需要跨境网络加速的用户，提供基础、旗舰、团队三档订阅。按设备数量、月流量与线路类型区分，可通过 Clash 客户端导入订阅使用。",
+          "AI_VISUAL_TITLE": "壁虎云 Clash 订阅方案",
+          "AI_HIGHLIGHT_1": "三档订阅按需选择",
+          "AI_HIGHLIGHT_2": "按设备数区分套餐",
+          "AI_HIGHLIGHT_3": "支持 Clash 订阅导入",
+          "AI_FEATURES_TITLE": "套餐与使用特点",
+          "AI_FEATURES_INTRO": "从设备数量、流量和线路需求出发，选择适合的订阅档位。",
+          "AI_FEATURE_TITLE_1": "按设备规模选套餐",
+          "AI_FEATURE_TEXT_1": "基础版支持 3 台设备，旗舰版支持 5 台，团队版支持 20 台同时在线。",
+          "AI_FEATURE_TITLE_2": "按流量需求匹配档位",
+          "AI_FEATURE_TEXT_2": "每月流量从 100GB 到 1000GB，按使用强度选择，避免超额。",
+          "AI_FEATURE_TITLE_3": "订阅周期灵活",
+          "AI_FEATURE_TEXT_3": "支持月付与年付，年付方案按对应档位价格折算，长期使用更合适。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLIENTS_INTRO": "不同系统可选用对应 Clash 客户端，建议从订阅导入开始配置。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版 ¥15/月、旗舰版 ¥35/月、团队版 ¥85/月，年付分别为 ¥150、¥350、¥850。",
+          "AI_GUIDE_TITLE": "订阅配置三步",
+          "AI_GUIDE_INTRO": "先选套餐，再确认设备与线路要求，最后按客户端文档导入订阅。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TEXT_1": "根据设备数量与月流量需求，从基础版、旗舰版、团队版中确定一档。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认设备系统与 Clash 客户端版本，检查线路类型与流媒体解锁需求。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "参照所选客户端文档导入订阅地址，完成后测试节点连通性。",
+          "AI_CLOSING_TITLE": "选好套餐再配置",
+          "AI_CLOSING_TEXT": "根据设备数量和流量需求选定档位，再按客户端文档完成订阅导入。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_ANSWER_1": "基础版适合单人日常浏览与基础流媒体使用，月付¥15或按年付¥150，每月100GB流量，最多3台设备同时在线。若同时使用手机、平板和电脑，基本能满足。",
+          "AI_FAQ_ANSWER_2": "旗舰版支持5台设备同时在线，每月300GB流量，包含全节点原生流媒体解锁与IPLC专线游戏加速优化，按年付¥350，适合多设备、需要游戏或流媒体加速的用户。",
+          "AI_FAQ_ANSWER_3": "团队版每月1000GB流量，支持20台设备同时在线，提供VIP专属高带宽节点与企业定制路由，按年付¥850，适合小团队或工作室多人共享场景。",
+          "AI_FAQ_ANSWER_4": "年付更划算。基础版年付¥150、旗舰版年付¥350、团队版年付¥850，比按月支付节省两个月费用。先按月体验，确认稳定后再转年付也可以。",
+          "AI_FAQ_ANSWER_5": "先确认同时在线的设备数量，再估算每月流量用量。3台以内且流量需求低于100GB选基础版；5台左右且常看流媒体选旗舰版；20台设备或团队共享选团队版，按年付更省。",
+          "AI_FAQ_QUESTION_1": "基础版能满足日常使用吗？",
+          "AI_FAQ_QUESTION_2": "旗舰版多了哪些实用功能？",
+          "AI_FAQ_QUESTION_3": "团队版适合哪些人使用？",
+          "AI_FAQ_QUESTION_4": "月付和年付哪个更划算？",
+          "AI_FAQ_QUESTION_5": "如何判断自己该选哪一档套餐？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "ahlbhb.cn",
+    "host": "ahlbhb.cn"
+  },
+  "file_hashes": {
+    "index.html": "e4e26d13f0aa7e27237a6dce5cba58a3209c7ac5330439eaa9f7dabaad9a7185",
+    "sitemap.xml": "0a4668a020bd05610456b16f07048a2a8c1bf9945370d22f2490d4bc73036661",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "eac2745dadbea203a70bb9ceefb31a48de47e34568c7f405960067611c3a820f",
+    "robots.txt": "0e63fb5d9ad29b58a6dcd8b92ec1fe64dd5167f60f9bce97ef669e9ff36a429d",
+    "4018f041d61fd55af794e44647d619d9.txt": "457a60ba2b10f6210dc8662c527b52dc01edbd686b6f83489b51ca4e934e0731"
+  },
+  "revision": "112e75c9f434b1a38ac8164770374825c63eec1300b53ea35bde79f1dec42808"
+}
